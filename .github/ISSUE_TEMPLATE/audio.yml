@@ -1,0 +1,54 @@
+name: Audio and vocoder problem
+description: Report original or enhanced radio audio problems
+title: "[Audio]: "
+body:
+  - type: markdown
+    attributes:
+      value: "This report is public. Do not include voice recordings, callsigns, credentials, IP addresses or unredacted logs."
+  - type: input
+    id: version
+    attributes:
+      label: KMD version, image architecture and Raspberry Pi model
+    validations:
+      required: true
+  - type: input
+    id: radio
+    attributes:
+      label: Radio model, modem and vocoder hardware (if any)
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Digital mode
+      options: [DMR, YSF, D-STAR, P25, NXDN, Analog, Other, Unknown]
+    validations:
+      required: true
+  - type: dropdown
+    id: direction
+    attributes:
+      label: Audio direction
+      options: [Radio to network, Network to radio, Both, Unknown]
+  - type: dropdown
+    id: symptoms
+    attributes:
+      label: Audio symptoms
+      multiple: true
+      options:
+        - No audio
+        - Low or excessive volume
+        - Clipping or distortion
+        - Robotic or garbled speech
+        - Background noise or harsh speech
+        - Dropouts or missing frames
+        - Delay or synchronization
+        - Vocoder missing or disconnected
+        - Enhancement or bypass failure
+        - CPU overload or overheating
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Steps to reproduce, network name, audio profile and whether original audio is affected
+    validations:
+      required: true
