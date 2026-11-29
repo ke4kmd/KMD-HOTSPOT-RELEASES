@@ -1,0 +1,32 @@
+name: Network audio and packet loss
+description: Report internet-related audio interruptions
+title: "[Network audio]: "
+body:
+  - type: markdown
+    attributes:
+      value: "Public report. Do not include IP addresses, credentials, callsigns, raw packets or voice recordings."
+  - type: input
+    id: version
+    attributes:
+      label: KMD version, architecture and Pi model
+    validations:
+      required: true
+  - type: dropdown
+    id: connection
+    attributes:
+      label: Internet connection
+      options: [Ethernet, Wi-Fi, Cellular, Satellite, Other]
+  - type: dropdown
+    id: symptoms
+    attributes:
+      label: Symptoms
+      multiple: true
+      options: [Audio dropouts, Delayed audio, Repeated audio, Garbled audio, Packet loss, High jitter, Disconnection, Reconnect failure, Buffer failure, Other]
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Mode, network, direction, observed statistics and reproduction steps
+    validations:
+      required: true
