@@ -1,0 +1,27 @@
+name: KMD bug report
+description: Report a flashing, boot, Wi-Fi or software problem
+title: "[Bug]: "
+body:
+  - type: markdown
+    attributes:
+      value: "Public report: do not include passwords, tokens, IP addresses, callsigns or unredacted logs."
+  - type: input
+    id: version
+    attributes:
+      label: KMD version and architecture
+    validations:
+      required: true
+  - type: input
+    id: hardware
+    attributes:
+      label: Raspberry Pi model and SD card capacity
+  - type: textarea
+    id: problem
+    attributes:
+      label: Error and steps to reproduce
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Redacted error message or screenshot
